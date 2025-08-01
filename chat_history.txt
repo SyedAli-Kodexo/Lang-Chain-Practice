@@ -1,0 +1,2 @@
+HumanMesage(content="I want my refund")
+AIMessage(content="2 days")
